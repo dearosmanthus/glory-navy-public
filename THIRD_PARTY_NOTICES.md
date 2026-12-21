@@ -6,4 +6,4 @@ Preserve source/version records when updating game data. Current scan input/outp
 
 JavaScript dependencies are identified by `package.json` and `package-lock.json`. Each dependency retains its upstream license; installation obtains the package's accompanying license text. `node_modules/` is not included in this repository.
 
-The project owner has not selected an open-source license for original project code. Repository access does not grant rights to relicense CCP data, dependency code or other third-party assets.
+The project's original code is licensed under [MITNC-1.0](LICENSE). Repository access does not grant rights to relicense CCP data, dependency code or other third-party assets.
